@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.14](https://github.com/mikemrm/charts/compare/nginx-redirect-v0.4.13...nginx-redirect-v0.4.14) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update nginx docker tag to v1.31.11 ([#164](https://github.com/mikemrm/charts/issues/164)) ([71a10bb](https://github.com/mikemrm/charts/commit/71a10bb2e3f79af1ca4763fcb365d6d1ea9fdb3c))
+
 ## [0.4.13](https://github.com/mikemrm/charts/compare/nginx-redirect-v0.4.12...nginx-redirect-v0.4.13) (2026-11-20)
 
 

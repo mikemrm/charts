@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.14](https://github.com/mikemrm/charts/compare/lemmy-v0.3.13...lemmy-v0.3.14) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dessalines/lemmy docker tag to v0.19.22 ([#165](https://github.com/mikemrm/charts/issues/165)) ([f3da777](https://github.com/mikemrm/charts/commit/f3da77750177b548a85fbcda0cd6c22425849362))
+
 ## [0.3.13](https://github.com/mikemrm/charts/compare/lemmy-v0.3.12...lemmy-v0.3.13) (2026-10-26)
 
 
