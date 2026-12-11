@@ -61,4 +61,3 @@ dependencies:
 | resources | object | `{}` |  |
 | resourcesPreset | string | `"nano"` |  |
 | service.enabled | bool | `false` |  |
-

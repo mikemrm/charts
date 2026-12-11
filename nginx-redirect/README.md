@@ -1,6 +1,6 @@
 # nginx-redirect
 
-![Version: v0.4.13](https://img.shields.io/badge/Version-v0.4.13-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.31.9](https://img.shields.io/badge/AppVersion-1.31.9-informational?style=flat-square)
+![Version: v0.4.14](https://img.shields.io/badge/Version-v0.4.14-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.31.11](https://img.shields.io/badge/AppVersion-1.31.11-informational?style=flat-square)
 
 A simple deployment to redirect requests.
 
@@ -14,7 +14,7 @@ Chart Dependency:
 dependencies:
   - name: nginx-redirect
     repository: 'oci://mrmhub.io/mikemrm'
-    version: 'v0.4.13'
+    version: 'v0.4.14'
 ```
 
 ## Requirements
@@ -56,4 +56,3 @@ dependencies:
 | proxy_real_ip_from | list | `[]` |  |
 | redirects | object | `{}` |  |
 | resolver | string | `"kube-dns.kube-system.svc.cluster.local"` |  |
-
